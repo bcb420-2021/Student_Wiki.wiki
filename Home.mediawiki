@@ -19,4 +19,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Wenkai Cao
 | https://github.com/bcb420-2021/Wenkai_Cao/wiki
 | https://github.com/bcb420-2021/Wenkai_Cao
+|-
+| Alex Daiejavad
+| https://github.com/bcb420-2021/Alex_Daiejavad/wiki
+| https://github.com/bcb420-2021/Alex_Daiejavad
 |}
