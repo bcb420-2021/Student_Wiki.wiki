@@ -43,4 +43,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Angela Wong
 | https://github.com/bcb420-2021/Angela_Wong/wiki
 | https://github.com/bcb420-2021/Angela_Wong
+|-
+| Terrence Amponsah
+| https://github.com/bcb420-2021/Terrence_Amponsah/wiki
+| https://github.com/bcb420-2021/Terrence_Amponsah
 |}
