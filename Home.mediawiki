@@ -39,4 +39,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Bianca Pokhrel
 | https://github.com/bcb420-2021/Bianca_Pokhrel/wiki
 | https://github.com/bcb420-2021/Bianca_Pokhrel
+|-
+| Angela Wong
+| https://github.com/bcb420-2021/Angela_Wong/wiki
+| https://github.com/bcb420-2021/Angela_Wong
 |}
