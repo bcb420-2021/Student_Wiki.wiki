@@ -35,4 +35,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Zhiwen Tan
 | https://github.com/bcb420-2021/Zhiwen_Tan/wiki
 | https://github.com/bcb420-2021/Zhiwen_Tan
+|-
+| Bianca Pokhrel
+| https://github.com/bcb420-2021/Bianca_Pokhrel/wiki
+| https://github.com/bcb420-2021/Bianca_Pokhrel
 |}
