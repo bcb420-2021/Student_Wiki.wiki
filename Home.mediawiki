@@ -51,4 +51,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Tianyu Lu
 | https://github.com/tianyu-lu/Tianyu_Lu/wiki
 | https://github.com/tianyu-lu/Tianyu_Lu
+|-
+| Feifei Li
+| https://github.com/bcb420-2021/Feifei_Li/wiki
+| https://github.com/bcb420-2021/Feifei_Li
 |}
