@@ -27,4 +27,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Khaled Elemam
 | https://github.com/bcb420-2021/Khaled_Elemam/wiki
 | https://github.com/bcb420-2021/Khaled_Elemam
+|-
+| Kuai Yu
+| https://github.com/bcb420-2021/Kuai_Yu/wiki
+| https://github.com/bcb420-2021/Kuai_Yu
 |}
