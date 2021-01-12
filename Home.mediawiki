@@ -47,4 +47,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Terrence Amponsah
 | https://github.com/bcb420-2021/Terrence_Amponsah/wiki
 | https://github.com/bcb420-2021/Terrence_Amponsah
+|-
+| Tianyu Lu
+| https://github.com/tianyu-lu/Tianyu_Lu/wiki
+| https://github.com/tianyu-lu/Tianyu_Lu
 |}
