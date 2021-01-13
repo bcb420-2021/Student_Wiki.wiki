@@ -57,6 +57,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2021/Feifei_Li
 |-
 | George Ly
-| https://github.com/bcb420-2021/George_Ly
 | https://github.com/bcb420-2021/George_Ly/wiki
+| https://github.com/bcb420-2021/George_Ly
 |}
