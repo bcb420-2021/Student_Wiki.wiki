@@ -59,4 +59,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | George Ly
 | https://github.com/bcb420-2021/George_Ly/wiki
 | https://github.com/bcb420-2021/George_Ly
+|-
+| Jack Stanley
+| https://github.com/bcb420-2021/Jack_Stanley/wiki
+| https://github.com/bcb420-2021/Jack_Stanley
 |}
