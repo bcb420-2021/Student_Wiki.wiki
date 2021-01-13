@@ -63,4 +63,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jack Stanley
 | https://github.com/bcb420-2021/Jack_Stanley/wiki
 | https://github.com/bcb420-2021/Jack_Stanley
+|-
+| Emily So 
+| https://github.com/bcb420-2021/Emily_So/wiki
+| https://github.com/bcb420-2021/Emily_So
 |}
