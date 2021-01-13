@@ -71,4 +71,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yutong Chen
 | https://github.com/bcb420-2021/Yutong_Chen/wiki
 | https://github.com/bcb420-2021/Yutong_Chen
+|-
+| Micaela Consens
+| https://github.com/bcb420-2021/Micaela_Consens/wiki
+| https://github.com/bcb420-2021/Micaela_Consens
 |}
