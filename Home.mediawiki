@@ -87,4 +87,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Sijie Xu
 | https://github.com/bcb420-2021/Sijie_Xu/wiki
 | https://github.com/bcb420-2021/Sijie_Xu
+|-
+|Ishan Sharma
+| https://github.com/bcb420-2021/Ishan_Sharma/wiki
+| https://github.com/bcb420-2021/Ishan_Sharma
 |}
