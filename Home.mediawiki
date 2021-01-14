@@ -79,4 +79,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Ryan Denniston
 | https://github.com/bcb420-2021/Ryan_Denniston/wiki
 | https://github.com/bcb420-2021/Ryan_Denniston
+|-
+|Alcides Albuquerque
+| https://github.com/bcb420-2021/Alcides_Albuquerque/wiki
+| https://github.com/bcb420-2021/Alcides_Albuquerque
 |}
