@@ -83,4 +83,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Alcides Albuquerque
 | https://github.com/bcb420-2021/Alcides_Albuquerque/wiki
 | https://github.com/bcb420-2021/Alcides_Albuquerque
+|-
+|Sijie Xu
+| https://github.com/bcb420-2021/Sijie_Xu/wiki
+| https://github.com/bcb420-2021/Sijie_Xu
 |}
