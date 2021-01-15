@@ -107,4 +107,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Ning Sun
 |https://github.com/bcb420-2021/Ning_Sun/wiki
 |https://github.com/bcb420-2021/Ning_Sun/
+|-
+|Zijin He
+|https://github.com/bcb420-2021/Zijin_He/wiki
+|https://github.com/bcb420-2021/Zijin_He/
 |}
