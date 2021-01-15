@@ -99,4 +99,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Anthony Cheung
 | https://github.com/bcb420-2021/Anthony_Cheung/wiki
 | https://github.com/bcb420-2021/Anthony_Cheung
+|-
+|Nasha Sethna
+| https://github.com/bcb420-2021/Nasha_Sethna/wiki
+| https://github.com/bcb420-2021/Nasha_Sethna
 |}
