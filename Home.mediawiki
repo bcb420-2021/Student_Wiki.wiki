@@ -115,4 +115,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Zijin He
 |https://github.com/bcb420-2021/Zijin_He/wiki
 |https://github.com/bcb420-2021/Zijin_He
+|-
+|Michael Wong
+| https://github.com/bcb420-2021/Michael_Wong/wiki
+| https://github.com/bcb420-2021/Michael_Wong
 |}
