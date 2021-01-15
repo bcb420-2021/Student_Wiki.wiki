@@ -91,4 +91,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Ishan Sharma
 | https://github.com/bcb420-2021/Ishan_Sharma/wiki
 | https://github.com/bcb420-2021/Ishan_Sharma
+|-
+|Areej Negm
+| https://github.com/bcb420-2021/Areej_Negm/wiki
+| https://github.com/bcb420-2021/Areej_Negm
 |}
