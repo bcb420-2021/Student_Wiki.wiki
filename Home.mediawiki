@@ -103,4 +103,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Nasha Sethna
 | https://github.com/bcb420-2021/Nasha_Sethna/wiki
 | https://github.com/bcb420-2021/Nasha_Sethna
+|-
+|Ning Sun
+|https://github.com/bcb420-2021/Ning_Sun/wiki
+|https://github.com/bcb420-2021/Ning_Sun/
 |}
