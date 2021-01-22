@@ -123,4 +123,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Juliana Chu
 | https://github.com/bcb420-2021/Juliana_Chu/wiki
 | https://github.com/bcb420-2021/Juliana_Chu
+|-
+|Shivam Bhatt
+| https://github.com/bcb420-2021/Shivam_Bhatt/wiki
+| https://github.com/bcb420-2021/Shivam_Bhatt
 |}
