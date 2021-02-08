@@ -141,5 +141,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072 GSE70072]
 | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer
+|-
+| Tianyu Lu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152418 GSE152418]
+| Systems biological assessment of immunity to severe and mild COVID-19 infections
 |
 |}
