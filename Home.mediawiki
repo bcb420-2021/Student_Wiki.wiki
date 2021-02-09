@@ -149,9 +149,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good. 
 |-
 | Ryan Denniston
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84166 GSE84166]
-| L-MYC Expression Maintains Self Renewal and Prolongs Multipotency of Primary Human Neural Stem Cells
-| I am worried about replicates for this paper.  It looks like they might only have 2 replicates per condition.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74201 GSE74201]
+| Genomic Analysis Reveals Disruption of Striatal Neuronal Development and Therapeutic Targets in a Human Neural Stem Cell Model of Huntington’s Disease (changed)
+| 
 |-
 | Feifei Li
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153931 GSE153931]
