@@ -149,7 +149,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good. 
 |-
 | Ryan Denniston
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84166]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84166 GSE84166]
 | L-MYC Expression Maintains Self Renewal and Prolongs Multipotency of Primary Human Neural Stem Cells
 |
 |}
