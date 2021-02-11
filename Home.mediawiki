@@ -163,4 +163,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58933 GSE58933]
 | Hyper-excitability of Neurons generated from Patients with Bipolar Disorder
 |
+|-
+| Micaela Consens
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97356 GSE97356]
+| Gene expression associated with PTSD in World Trade Center responders: An RNA sequencing study
+|
 |}
