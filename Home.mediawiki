@@ -160,7 +160,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Emily So 
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE55924 GSE55924]
-| Short-term fasting effect on skeletal muscle: time course
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54839 GSE54839]
+| Cocaine abuse effect on the midbrain	
 |
 |}
