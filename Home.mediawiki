@@ -160,7 +160,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Emily So 
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78104 GSE78104]
-| lncRNA and mRNA expression data in peripheral blood sampled from patients with Obsessive-Compulsive Disorder
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58933 GSE58933]
+| Hyper-excitability of Neurons generated from Patients with Bipolar Disorder
 |
 |}
