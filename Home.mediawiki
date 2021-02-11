@@ -161,6 +161,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Emily So 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54839 GSE54839]
-| Cocaine abuse effect on the midbrain	
+| A molecular profile of chronic cocaine abuse includes differential expression of genes regulating transcription, chromatin and dopamine cell phenotype
 |
 |}
