@@ -169,7 +169,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Wenkai Cao
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36980 GSE36980]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53890 GSE53890]
 | Expression data from post mortem Alzheimer's disease brains
 |
 |}
