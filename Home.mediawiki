@@ -160,7 +160,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Emily So 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46562 GSE46562]
-| RNA-seq in neurons derived from iPSCs in controls and patients with schizophrenia and 22q11 del
+| RNA-seq in neurons derived from iPSCs in controls and patients with schizophrenia and 22q11 del (changed)
 | 
 |-
 | Micaela Consens
