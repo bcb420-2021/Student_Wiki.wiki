@@ -161,16 +161,16 @@ This repository wiki will be the main location for wiki updates by students in t
 | Emily So 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80635 GSE80635 ]
 | Psychoactive pharmaceuticals at environmental concentrations induce in vitro gene expressions associated with neurological disorders
-|
+| Make sure that they authors of this paper submitted all the samples.  The paper says that they have 3 replicates for each condition but the GEO record only lists 3 samples.  They also used MiSeq.  Make sure that their coverage is good and they didn't just sequence a small set of genes. 
 |-
 | Micaela Consens
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97356 GSE97356]
 | Gene expression associated with PTSD in World Trade Center responders: An RNA sequencing study
-|
+| ✓ Looks good. 
 |-
 | Wenkai Cao
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53890 GSE53890]
 | Comparison of the gene expression profiles of adult human brain samples from frontal cortical regions, including samples from young, middle
 aged, normal aged.
-|
+| This is a microarray dataset.  Be aware that normalization and scoring use different packages than covered in class (limma is often used to score microarray data).  The dataset also consists of a wide range of ages.  Defining two classes to compare might be challenging.
 |}
