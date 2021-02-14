@@ -159,8 +159,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Does this paper have Bulk RNASeq associated with it?  All I see is single cell RNASeq.
 |-
 | Emily So 
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63738 GSE63738 ]
-| Next Generation Sequencing Facilitates Comparisons of Control and Schizophrenia-Patient derived hiPSC-derived NPCs
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80635 GSE80635 ]
+| Psychoactive pharmaceuticals at environmental concentrations induce in vitro gene expressions associated with neurological disorders
 |
 |-
 | Micaela Consens
