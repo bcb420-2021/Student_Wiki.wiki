@@ -159,8 +159,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 | Emily So 
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81965 GSE81965]
-| RNA-sequencing of human skeletal myocytes from healthy, obese, and type 2 diabetic subjects (changed)
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121212 GSE121212]
+| Atopic Dermatitis, Psoriasis and healthy control RNA-seq cohort (changed)
 | 
 |-
 | Micaela Consens
