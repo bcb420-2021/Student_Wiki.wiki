@@ -156,7 +156,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Feifei Li
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152641 GSE152641]
 | Transcriptomic Similarities and Differences in Host Response between SARS-CoV-2 and Other Viral Infection (changed)
-| 
+| ✓ Looks good.
 |-
 | Emily So 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46562 GSE46562]
