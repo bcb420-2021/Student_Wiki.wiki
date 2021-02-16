@@ -182,5 +182,5 @@ aged, normal aged.
 | Sijie Xu 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78871 GSE78871]
 | Age-related changes in microRNA levels in serum
-| 
+| Looks like they only supply RAW as opposed to count data and not sure if the RNASeq data is actually just for miRNAs that they are interested in.  Might be a difficult data set to process. 
 |}
