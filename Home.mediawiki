@@ -173,4 +173,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | Comparison of the gene expression profiles of adult human brain samples from frontal cortical regions, including samples from young, middle
 aged, normal aged.
 | This is a microarray dataset.  Be aware that normalization and scoring use different packages than covered in class (limma is often used to score microarray data).  The dataset also consists of a wide range of ages.  Defining two classes to compare might be challenging.
+|-
+| Zhiwen Tan
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145412 GSE145412]
+| Evaluation of transcriptomic regulations behind metabolic syndrome in obese and lean subjects
+| 
 |}
