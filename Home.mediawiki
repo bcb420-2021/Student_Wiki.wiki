@@ -159,7 +159,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 | Emily So 
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136666 GSE136666]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE46562 GSE46562]
 | Transcriptomic profiling of substantia nigra and putamen in Parkinson’s disease (changed)
 | 
 |-
