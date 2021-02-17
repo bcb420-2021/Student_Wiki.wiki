@@ -187,5 +187,5 @@ aged, normal aged.
 | Nasha Sethna 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190] '''or''' <br/> [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111842 GSE111842]
 | RNA sequencing derived from intestinal biopsies from healthy controls and celiac disease patients <br/>'''or''' <br/>RNA-Seq of Circulating Tumor Cells in Stage II-III Breast Cancer
-| GSE146190 - ✓ Looks good. <br/> GSE111842 - not sure if there is count data associated with it.  Looks like just a RAW file.  Also, might be complicated to figure out how to define differential expression later.  They used clinical parameters to compare different tumors and it might not be so straightforward to replicate.
+| GSE146190 - ✓ Looks good. <br/> <br/>GSE111842 - not sure if there is count data associated with it.  Looks like just a RAW file.  Also, might be complicated to figure out how to define differential expression later.  They used clinical parameters to compare different tumors and it might not be so straightforward to replicate.
 |}
