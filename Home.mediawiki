@@ -186,6 +186,6 @@ aged, normal aged.
 |- 
 | Nasha Sethna 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190] '''or''' <br/> [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111842 GSE111842]
-| RNA sequencing derived from intestinal biopsies from healthy controls and celiac disease patients '''or''' <br/>RNA-Seq of Circulating Tumor Cells in Stage II-III Breast Cancer
+| RNA sequencing derived from intestinal biopsies from healthy controls and celiac disease patients <br/>'''or''' <br/>RNA-Seq of Circulating Tumor Cells in Stage II-III Breast Cancer
 |
 |}
