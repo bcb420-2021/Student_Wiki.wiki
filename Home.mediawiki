@@ -187,5 +187,5 @@ aged, normal aged.
 | Nasha Sethna 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190]
 | RNA sequencing derived from intestinal biopsies from healthy controls and celiac disease patients
-| GSE146190 - ✓ Looks good.
+| ✓ Looks good.
 |}
