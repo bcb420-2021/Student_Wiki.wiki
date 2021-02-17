@@ -183,4 +183,9 @@ aged, normal aged.
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89225 GSE89225]
 | Regulatory T cells exhibit distinct features in human breast cancer (Changed Feb 16 after initial review)
 | ✓ Looks good.
+|- 
+| Nasha Sethna 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190]
+| RNA sequencing derived from intestinal biopsies from healthy controls and celiac disease patients
+|
 |}
