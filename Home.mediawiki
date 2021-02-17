@@ -188,4 +188,10 @@ aged, normal aged.
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146190 GSE146190]
 | RNA sequencing derived from intestinal biopsies from healthy controls and celiac disease patients
 | ✓ Looks good.
+|- 
+| George Ly
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143318 GSE143318]
+| RNAseq analysis highlights significant transcriptional changes within the livers of patients with alcoholic hepatitis.
+| 
+|-
 |}
