@@ -196,7 +196,7 @@ aged, normal aged.
 |-
 | Yutong Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35200 GSE35200]
-| GSK-3A and GSK-3B knockdown in AML cell lines
+| Glycogen synthase kinase 3 α knockdown in acute myeloid leukemia cell lines
 |
 |-
 |}
