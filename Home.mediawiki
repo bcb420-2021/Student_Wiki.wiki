@@ -195,8 +195,8 @@ aged, normal aged.
 | 
 |-
 | Yutong Chen
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE55503 GSE55503]
-| Protein kinase C δ deficiency effect on breast cancer cells
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165025 GSE165025]
+| BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell receptor ACE2
 |
 |-
 | Michael Wong
