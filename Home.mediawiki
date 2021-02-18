@@ -204,4 +204,10 @@ aged, normal aged.
 | Copy Number Variation at 16p11.2 Imparts Transcriptional Alterations in Neural Development in an hiPSC-derived Model of Corticogenesis
 |
 |-
+| Khaled Elemam
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879 GSE151879]
+| Cardiomyocytes Infected by SARS-CoV-2 Recruit Cardiotoxic Macrophages
+|
+|-
+
 |}
