@@ -202,5 +202,6 @@ aged, normal aged.
 | Michael Wong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144736 GSE144736]
 | Copy Number Variation at 16p11.2 Imparts Transcriptional Alterations in Neural Development in an hiPSC-derived Model of Corticogenesis
+|
 |-
 |}
