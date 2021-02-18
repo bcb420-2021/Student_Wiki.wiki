@@ -195,8 +195,8 @@ aged, normal aged.
 | 
 |-
 | Yutong Chen
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35200 GSE35200]
-| Glycogen synthase kinase 3 α knockdown in acute myeloid leukemia cell lines
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE55503 GSE55503]
+| Protein kinase C δ deficiency effect on breast cancer cells
 |
 |-
 |}
