@@ -190,9 +190,9 @@ aged, normal aged.
 | ✓ Looks good.
 |- 
 | George Ly
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143318 GSE143318]
-| RNAseq analysis highlights significant transcriptional changes within the livers of patients with alcoholic hepatitis.
-| Does this dataset have counts data?  Looks like the data associated with it might just be the differential genes.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158752 GSE158752]
+| Expression of SARS-CoV-2 receptor ACE2 and coincident host response signature varies by asthma inflammatory phenotype. (Changed)
+| 
 |-
 | Yutong Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156008 GSE156008]
