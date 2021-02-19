@@ -192,22 +192,22 @@ aged, normal aged.
 | George Ly
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143318 GSE143318]
 | RNAseq analysis highlights significant transcriptional changes within the livers of patients with alcoholic hepatitis.
-| 
+| Does this dataset have counts data?  Looks like the data associated with it might just be the differential genes.
 |-
 | Yutong Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156008 GSE156008]
 | Fatty acid metabolism mediates venetoclax resistance in acute myeloid leukemia stem cells
-|
+| Data set looks good.  Not sure what the data type is though.  Unclear from the title on the file.  If the data is counts then it looks good. 
 |-
 | Michael Wong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144736 GSE144736]
 | Copy Number Variation at 16p11.2 Imparts Transcriptional Alterations in Neural Development in an hiPSC-derived Model of Corticogenesis
-|
+| ✓ Looks good.
 |-
 | Khaled Elemam
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879 GSE151879]
 | Cardiomyocytes Infected by SARS-CoV-2 Recruit Cardiotoxic Macrophages
-|
+| ✓ Looks good.
 |-
 
 |}
