@@ -214,5 +214,10 @@ aged, normal aged.
 | Platelet miRNA bio-signature discriminates between dementia with Lewy bodies and Alzheimer’s disease
 |
 |-
+| Jack Stanley
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847 GSE166847]
+| Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (just RNA-Seq; the methylation dataset has a different ID in the database)
+|
+|-
 
 |}
