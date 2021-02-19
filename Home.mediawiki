@@ -195,9 +195,9 @@ aged, normal aged.
 | 
 |-
 | Yutong Chen
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156008 GSE156008]
-| Fatty acid metabolism mediates venetoclax resistance in acute myeloid leukemia stem cells
-| Data set looks good.  Not sure what the data type is though.  Unclear from the title on the file.  If the data is counts then it looks good. 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119021 GSE119021]
+| A novel long non-coding RNA HOXC-AS3 mediates tumorigenesis of gastric cancer by binding to YBX1 (Changed)
+| 
 |-
 | Michael Wong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144736 GSE144736]
