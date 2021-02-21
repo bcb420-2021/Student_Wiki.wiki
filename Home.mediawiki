@@ -220,8 +220,8 @@ aged, normal aged.
 | ✓ Looks good.
 |-
 | Ishan Sharma
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155700 GSE155700]
-| Different RNA profiles in plasma derived small and large extracellular vesicles of Neurodegenerative diseases patients.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154583 GSE154583]
+| Comprehensive analyses of B cell compartments across the human body reveal novel subsets and a gut resident memory phenotype. (changed)
 | ✓ Looks good but it is a very large and complicated dataset. They have associated a lot of files with it.
 |-
 |
