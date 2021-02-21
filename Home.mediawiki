@@ -200,9 +200,9 @@ aged, normal aged.
 | 
 |-
 | Michael Wong
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144736 GSE144736]
-| Copy Number Variation at 16p11.2 Imparts Transcriptional Alterations in Neural Development in an hiPSC-derived Model of Corticogenesis
-| ✓ Looks good.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150429 GSE150429]
+| Transcriptional signatures of participant-derived neural progenitor cells and neurons implicate altered Wnt signaling in Phelan McDermid syndrome and autism (Changed)
+|
 |-
 | Khaled Elemam
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879 GSE151879]
