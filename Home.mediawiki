@@ -200,8 +200,8 @@ aged, normal aged.
 | 
 |-
 | Michael Wong
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150429 GSE150429]
-| Transcriptional signatures of participant-derived neural progenitor cells and neurons implicate altered Wnt signaling in Phelan McDermid syndrome and autism (Changed)
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129806 GSE129806]
+| Cellular and molecular characterization of multiplex autism in human induced pluripotent stem cell-derived neurons (Changed)
 |
 |-
 | Khaled Elemam
