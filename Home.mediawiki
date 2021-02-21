@@ -192,17 +192,17 @@ aged, normal aged.
 | George Ly
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158752 GSE158752]
 | Expression of SARS-CoV-2 receptor ACE2 and coincident host response signature varies by asthma inflammatory phenotype. (Changed)
-| 
+| ✓ Looks good.
 |-
 | Yutong Chen
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119021 GSE119021]
 | A novel long non-coding RNA HOXC-AS3 mediates tumorigenesis of gastric cancer by binding to YBX1 (Changed)
-| 
+| ✓ Looks good.
 |-
 | Michael Wong
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129806 GSE129806]
 | Cellular and molecular characterization of multiplex autism in human induced pluripotent stem cell-derived neurons (Changed)
-|
+| ✓ Looks good.
 |-
 | Khaled Elemam
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151879 GSE151879]
@@ -212,17 +212,17 @@ aged, normal aged.
 | Alcides Albuquerque
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147218 GSE147218]
 | Platelet miRNA bio-signature discriminates between dementia with Lewy bodies and Alzheimer’s disease
-|
+| This is miSeq data as opposed to RNASeq data.  miSeq measures microRNAs which are powerful regulators on RNASeq expression.  Check to see if the expression matrix they supply has expression for more than just the microRNAs.  
 |-
 | Jack Stanley
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847 GSE166847]
 | Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (just RNA-Seq; the methylation dataset has a different ID in the database)
-|
+| ✓ Looks good.
 |-
 | Ishan Sharma
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155700 GSE155700]
 | Different RNA profiles in plasma derived small and large extracellular vesicles of Neurodegenerative diseases patients.
-|
+| ✓ Looks good but it is a very large and complicated dataset. They have associated a lot of files with it.
 |-
 |
 |}
