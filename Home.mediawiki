@@ -225,8 +225,8 @@ aged, normal aged.
 | ✓ Looks good but it is a very large and complicated dataset. They have associated a lot of files with it.
 |-
 | Angela Wong
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637 GSE107637]
-| RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114260 GSE114260]
+| Effect of estrogen (E2) treatment on the C4-12 relative to the MCF7 cells
 | 
 |-
 |
