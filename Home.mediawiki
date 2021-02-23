@@ -243,4 +243,8 @@ aged, normal aged.
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122002 GSE122002]
 | Dioxin and AHR impairs mesoderm gene expression and cardiac differentiation in human embryonic stem cells (RNA-Seq)
 | Looks like they only supply the RAW files.
+|-
+| Zijin He
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158317 GSE158317]
+| Immune determinants for the mesenchymal identity of ovarian cancer via exosome-mediated microRNA transfer
 |}
