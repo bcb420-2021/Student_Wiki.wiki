@@ -240,8 +240,8 @@ aged, normal aged.
 | ✓ Looks good.
 |-
 | Juliana Chu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122002 GSE122002]
-| Dioxin and AHR impairs mesoderm gene expression and cardiac differentiation in human embryonic stem cells (RNA-Seq)
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115122 GSE115122]
+| POU2F3 is a master regulator of a tuft cell-like variant of small cell lung cancer.(Changed)
 | Looks like they only supply the RAW files.
 |-
 | Zijin He
