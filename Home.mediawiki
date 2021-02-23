@@ -237,5 +237,4 @@ aged, normal aged.
 | Bianca Pokhrel
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79636 GSE79636]
 | RNA-seq transcriptome profiling of human-induced pluripotent stem cells to characterize gene expression variation across individuals and within multiple iPSC lines from the same individual
-|
-}
+|}
