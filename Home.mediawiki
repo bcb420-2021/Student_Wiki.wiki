@@ -237,8 +237,10 @@ aged, normal aged.
 | Bianca Pokhrel
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149050 GSE149050]
 | Multi-cell type gene co-expression network analysis reveals coordinated interferon response and cross cell-type correlations in systemic lupus erythematosus
+| ✓ Looks good.
 |-
 | Juliana Chu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122002 GSE122002]
 | Dioxin and AHR impairs mesoderm gene expression and cardiac differentiation in human embryonic stem cells (RNA-Seq)
+| Looks like they only supply the RAW files.
 |}
