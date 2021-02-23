@@ -230,9 +230,9 @@ aged, normal aged.
 | ✓ Looks good.
 |-
 | Areej Negm
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161731 GSE161731]
-| Transcriptome responses to SARS-COVID-2 in peripheral blood samples reveal unique immune responses.
-| ✓ Looks good.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157852 GSE157852]
+| Brain organoid models for SARS-CoV-2 infection suggest that choroid plexus epithelial tissues are particularly susceptible to neurotropism. (changed)
+| 
 |-
 | Bianca Pokhrel
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149050 GSE149050]
