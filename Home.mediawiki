@@ -274,6 +274,8 @@ aged, normal aged.
 | [https://github.com/bcb420-2021/Ryan_Denniston/wiki/Homework-Assignment:-Annotation-Resources STRING ]
 | Ryan Denniston
 |-
+| [https://github.com/bcb420-2021/Michael_Wong/wiki/Journal#31-annotation-resources CellbaseR]
+| Michael Wong
 |-}
 
 == Homework Assignment - Due March 9, 2021 ==
