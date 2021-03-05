@@ -286,6 +286,9 @@ aged, normal aged.
 |-
 | [https://github.com/bcb420-2021/Zhiwen_Tan/wiki/Journal#homework-1 TCGA]
 | Zhiwen Tan
+|-
+| [https://github.com/bcb420-2021/Emily_So/wiki/Homework-March-2nd eggNOG]
+| Emily So
 |-}
 
 == Homework Assignment - Due March 9, 2021 ==
