@@ -295,6 +295,9 @@ aged, normal aged.
 |-
 | [https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-5:-Homework-1 KEGG]
 | Micaela Consens
+|-
+| [https://www.ncbi.nlm.nih.gov/clinvar/docs/help/ ClinVar]
+| Tianyu Lu
 |-}
 
 == Homework Assignment - Due March 9, 2021 ==
