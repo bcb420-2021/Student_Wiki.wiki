@@ -301,8 +301,7 @@ aged, normal aged.
 |-
 | [https://github.com/bcb420-2021/Nasha_Sethna/wiki/Homework-Assignments#1_Annotation_Resource dbSNP]
 | Nasha Sethna
-|-
-}
+|-}
 
 == Homework Assignment - Due March 9, 2021 ==
 
