@@ -298,7 +298,11 @@ aged, normal aged.
 |-
 | [https://www.ncbi.nlm.nih.gov/clinvar/docs/help/ ClinVar]
 | Tianyu Lu
-|-}
+|-
+| [https://github.com/bcb420-2021/Nasha_Sethna/wiki/Homework-Assignments#1_Annotation_Resource dbSNP]
+| Nasha Sethna
+|-
+}
 
 == Homework Assignment - Due March 9, 2021 ==
 
