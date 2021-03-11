@@ -301,6 +301,9 @@ aged, normal aged.
 |-
 | [https://github.com/bcb420-2021/Nasha_Sethna/wiki/Homework-Assignments#1_Annotation_Resource dbSNP]
 | Nasha Sethna
+|-
+| [https://github.com/bcb420-2021/Jack_Stanley/wiki/5.-H1:-Annotation-Sources VariED]
+| Jack Stanley
 |-}
 
 == Homework Assignment - Due March 9, 2021 ==
