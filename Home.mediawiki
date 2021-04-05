@@ -293,7 +293,7 @@ aged, normal aged.
 | [https://github.com/bcb420-2021/Wenkai_Cao/wiki/Homework-March-2nd DAVID]
 | Wenkai Cao
 |-
-| [https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-5:-Homework-1 KEGG]
+| [https://github.com/bcb420-2021/Micaela_Consens/wiki/Journal-6:-Homework-1 KEGG]
 | Micaela Consens
 |-
 | [https://www.ncbi.nlm.nih.gov/clinvar/docs/help/ ClinVar]
