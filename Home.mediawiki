@@ -310,6 +310,9 @@ aged, normal aged.
 |-
 | [https://github.com/bcb420-2021/Sijie_Xu/wiki/Journal-Homework#Homework_1_Finding_Annotation_Data_set mirBase]
 | Sijie Xu
+|-
+| [https://github.com/bcb420-2021/Juliana_Chu/wiki/Journal-3-:-Home-Assignment-1 COSMIC]
+| Juliana Chu
 |-}
 
 == Homework Assignment - Due March 9, 2021 ==
