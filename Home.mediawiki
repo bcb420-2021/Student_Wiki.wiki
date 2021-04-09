@@ -304,6 +304,9 @@ aged, normal aged.
 |-
 | [https://github.com/bcb420-2021/Jack_Stanley/wiki/5.-H1:-Annotation-Sources VariED]
 | Jack Stanley
+|-
+| [https://github.com/bcb420-2021/Alcides_Albuquerque/wiki/7.-Homework-1 humsavar]
+| Alcides Albuquerque
 |-}
 
 == Homework Assignment - Due March 9, 2021 ==
