@@ -314,7 +314,7 @@ aged, normal aged.
 | [https://github.com/bcb420-2021/Juliana_Chu/wiki/Journal-3-:-Home-Assignment-1 COSMIC]
 | Juliana Chu
 |-
-| [https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-5:-Homework-1-ENSEMBL]
+| [https://github.com/bcb420-2021/Angela_Wong/wiki/Journal-Entry-5:-Homework-1-ENSEMBL ENSEMBL]
 | Angela Wong
 |-}
 
